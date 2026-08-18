@@ -1,7 +1,7 @@
-<h1>Group policy, password policy, and account locked </h1>
+<h1>Patch Management via Action1, documenting reports and audits </h1>
 
 <h2>Description</h2>
-THe following lab consists of some fundamental policies that can be applied to users and password policies, as well as locking out a user and how to let them log back in.Policy is very important, since it sets boundaries for employees for a safer IT environment, and adding policies to passwords will enhance the computer's security in a company. Also, users not being able to log-in to a computer is one of the most common issues in IT support, so comprehending this information is valuable and it's also implemented in cybersecurity.
+This lab consists of utilizing a free patch management tool called Action1. This is incredibly helpful for software deployment, the which lets us keep a system up to date and fix any existing bugs. Applying this in an organization may provide a more secure infrastructure and compliance. Documenting is essential and shouldn't be overlooked; this powerful tool also has a documentation feature, this gives us the ability to write down deployment details for another user and do audits. Patch management is important in cybersecurity, since it complies with ISO 27001 framework and is used for risk management. I will be showcasing the key features of Patch Management and how effective it is.
 <br />
 
 
