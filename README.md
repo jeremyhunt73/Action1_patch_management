@@ -20,12 +20,9 @@ Headed over to the official Action1 website and downloaded the agent that matche
 <img src="https://i.imgur.com/7d7DK6Q.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
- <img src="" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-After completely disabling the user, if I try to log in as Joseph in Windows 11 machine, it won't work, and an error message will pop-up. A user can be unlocked by simply checking "unlock account" in the account tab. <br/>
+A challenge I faced was sharing the local file to the VM, this was due to not having the Guest Additions, something that should be done as soon as installing the OS. Guest additions are essential for several VM tasks, for example: improved screen resolution, sharing folders, integrating mouse automatically, etc. I did this by inserting the CD image in 'devices' section in the VM toolbar and running the 'amd64' application file. <br/>
  <br />
-<img src="" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://i.imgur.com/sMfUTPx.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 <img src="" height="80%" width="80%" alt="Disk Sanitization Steps"/>
