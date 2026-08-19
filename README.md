@@ -25,18 +25,12 @@ A challenge I faced was sharing the local file to the VM, this was due to not ha
 <img src="https://i.imgur.com/sMfUTPx.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-<img src="" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-<img src="" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-A very relevant policy is logon hours. In user properties I clicked account and opened logon hours. It's possible to choose at what time or date a user can log in to a computer, this is useful in work environment for safety measures. <br/>
+Something that I also should've done right after Guest additions was creating a folder (I tried doing this without Guest additions, that' where I got confused). Now that I was able to share folders, i created one in Server 2016 by heading over to the VM settings → shared folders → add share. Now that the folder has been created, it will appear inside a network location, located in 'this PC'. <br/>
  <br />
-<img src="" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://i.imgur.com/4IMCWoL.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
- <img src="" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+ <img src="https://i.imgur.com/jiBI9fI.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 Another useful policy is setting an end date for a user to log-in, this is usually applied to employees who's term is expected to end soon. If they try logging in after the expiration date, they will receive an error message. <br/>
