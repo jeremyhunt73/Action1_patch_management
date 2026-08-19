@@ -16,8 +16,8 @@ This lab consists of utilizing a free patch management tool called Action1. This
 <h2>Walk-through:</h2>
 
 <p align="center">
-I deleted Joseph and disabled this account, a user created in Server 2016 and logged in Windows 11. This user is the subject I used as a sample throughout the lab. <br/>
-<img src="" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Headed over to the official Action1 website and downloaded the agent that matches my OS (msi file).  <br/>
+<img src="https://i.imgur.com/7d7DK6Q.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
  <img src="" height="80%" width="80%" alt="Disk Sanitization Steps"/>
