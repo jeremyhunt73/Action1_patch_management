@@ -38,31 +38,25 @@ I copied the agent file and pasted it on my shared machine folder in Server 2016
 <img src="https://i.imgur.com/e6mARR5.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Some of the most crucial password policies are expiration (how long the password will be valid for) and length (minimum characters required). These are fully customizable and key to make the log-in more secure. To do this, I headed over to Group Management Policy → right-clicked default domain policy → edit → Windows settings → security settings → account policy. <br/>
+Once the device is connected and Action1 is installed in Server 2016, by refreshing Action1 website in host machine, the VM should pop-up in endpoints. <br/>
  <br />
-<img src="" height="80%" width="80%" alt="Disk Sanitization Steps"/>
- <br />
-<br />
-<img src="" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-<img src="" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-If a user fails to log-in after certain amount of attempts, their account can be locked out for a set amount of time, this helps prevent brute force attacks. <br/>
- <br />
-<img src="" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://i.imgur.com/b9HktRv.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
  <br />
 <br />
-<img src="" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-<img src="" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-Applied group policies can be viewed by typing "gpresults /r" and "user name_of_user /domain" in CMD. It can also be viewed in default domain policy settings in Group Policy Management (a few windows will pop-up, I just clicked add). <br/>
+There are several handy tools for an endpoint, like rebooting a system for maintenance and running scripts. This can be done by clicking the three dots of the endpoint screen. <br/>
  <br />
-<img src="" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://i.imgur.com/HFuXIxm.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+ <br />
+<br />
+<img src="https://i.imgur.com/r2uI7Zk.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+<img src="https://i.imgur.com/KNVgBMV.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+If a system is missing updates, they can be installed from the host machine by clicking on the missing update, selecting them and deploy updates. It can be customized by selecting reboot options, frequency, time and date. <br/>
+ <br />
+<img src="https://i.imgur.com/L5icGJj.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
  <br />
 <br />
 <img src="" height="80%" width="80%" alt="Disk Sanitization Steps"/>
