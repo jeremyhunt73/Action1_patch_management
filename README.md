@@ -26,7 +26,7 @@ A challenge I faced was sharing the local file to the VM, this was due to not ha
 <img src="https://i.imgur.com/sMfUTPx.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Something that I also should've done right after Guest additions was creating a folder (I tried doing this without Guest additions, that' where I got confused). Now that I was able to share folders, i created one in Server 2016 by heading over to the VM settings → shared folders → add share. Now that the folder has been created, it will appear inside a network location, located in 'this PC'. <br/>
+Something that I also should've done right after Guest additions was creating a folder (I tried doing this without Guest additions, that's where I got confused). Now that I was able to share folders, i created one in Server 2016 by heading over to the VM settings → shared folders → add share. Now that the folder has been created, it will appear inside a network location, located in 'this PC'. <br/>
  <br />
 <img src="https://i.imgur.com/4IMCWoL.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
